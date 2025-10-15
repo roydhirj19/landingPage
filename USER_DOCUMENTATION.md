@@ -268,17 +268,4 @@ const API_URL = "http://localhost:5000/api/overlays";
 - Review browser console for client-side errors
 - Ensure all prerequisites are properly installed
 
-### Useful Resources
-- [HLS.js Documentation](https://github.com/video-dev/hls.js/)
-- [Flask Documentation](https://flask.palletsprojects.com/)
-- [MongoDB Documentation](https://docs.mongodb.com/)
-- [React Documentation](https://reactjs.org/docs/)
 
-## Version Information
-- **Version**: 1.0.0
-- **Last Updated**: January 2024
-- **Compatibility**: Modern browsers with HTML5 video support
-
----
-
-**Note**: This application is designed for development and testing purposes. For production use, ensure proper security measures, authentication, and performance optimizations are implemented.

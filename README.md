@@ -85,21 +85,35 @@ A full-stack web application for viewing live video streams with custom overlay 
 
 ```
 landingPage/
-├── client/                 # React frontend
+├── client/                     # React frontend
 │   ├── src/
-│   │   ├── components/     # React components
-│   │   ├── pages/         # Page components
-│   │   ├── api/           # API integration
-│   │   └── assets/        # Static assets
+│   │   ├── components/         # Reusable React components
+│   │   ├── pages/              # Page components
+│   │   ├── api/                # API integration (Axios requests)
+│   │   └── assets/             # Static assets (images, icons, CSS)
 │   └── package.json
-├── server/                # Flask backend
-│   ├── routes/            # API routes
-│   ├── models/            # Data models
-│   ├── db/                # Database configuration
-│   └── app.py            # Main application
-├── API_DOCUMENTATION.md   # API reference
-├── USER_DOCUMENTATION.md  # User guide
-└── README.md             # This file
+│
+├── server/                     # Flask backend
+│   ├── index.py                # Entry point to run Flask server
+│   ├── app.py                  # Flask app factory, CORS, blueprint registration
+│   ├── config.py               # Environment-based configuration
+│   ├── requirements.txt        # Python dependencies
+│   ├── .env                    # Environment variables (ignored by git)
+│   ├── db/
+│   │   └── index.py            # MongoDB connection setup
+│   ├── routes/
+│   │   └── overlay_routes.py   # API route definitions
+│   ├── controllers/
+│   │   └── overlay_controller.py # Business logic / request handling
+│   ├── validators/
+│   │   └── overlay_validator.py  # Input validation for overlays
+│   └── models/
+│       └── overplays_model.py    # Data serialization / MongoDB documents
+│
+├── API_DOCUMENTATION.md        # Backend API reference
+├── USER_DOCUMENTATION.md       # User guide
+└── README.md                   # Project overview and instructions
+
 ```
 
 ## 🔧 Configuration
@@ -164,15 +178,3 @@ HOST=0.0.0.0
 - Build production version: `npm run build`
 - Deploy `dist` folder to web server
 - Update API URL for production backend
-
-## 📄 License
-
-This project is part of a full-stack developer task. Please refer to the project requirements for usage guidelines.
-
-## 🤝 Contributing
-
-This is a demonstration project. For questions or issues, please refer to the documentation or contact the development team.
-
----
-
-**Built with ❤️ using React, Flask, and MongoDB**
