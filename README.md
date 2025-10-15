@@ -178,3 +178,4 @@ HOST=0.0.0.0
 - Build production version: `npm run build`
 - Deploy `dist` folder to web server
 - Update API URL for production backend
+
