@@ -92,7 +92,7 @@ landingPage/
 │   │   ├── api/                # API integration (Axios requests)
 │   │   └── assets/             # Static assets (images, icons, CSS)
 │   └── package.json
-│
+│ 
 ├── server/                     # Flask backend
 │   ├── index.py                # Entry point to run Flask server
 │   ├── app.py                  # Flask app factory, CORS, blueprint registration

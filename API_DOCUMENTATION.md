@@ -8,6 +8,7 @@ The RTSP Overlay API provides endpoints for managing video stream overlays. It a
 http://localhost:5000
 ```
 
+
 ## Authentication
 Currently, the API does not require authentication. In a production environment, you should implement proper authentication mechanisms.
 
